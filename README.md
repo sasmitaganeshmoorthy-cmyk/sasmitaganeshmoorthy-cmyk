@@ -1,127 +1,206 @@
-[README.md](https://github.com/user-attachments/files/35724196/README.md)
-<!--
-  Sasmita's GitHub profile README
-  Create a PUBLIC repository named exactly: sasmitaganeshmoorthy-cmyk
-  Then place this file at the repository root as README.md.
--->
+
+<!-- ===================================================== -->
+<!--                 SASMITA'S GITHUB PROFILE              -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:EADCF8,45:F5DCEB,100:DCEBFA&text=Sasmita&fontColor=55436F&fontSize=58&fontAlignY=38&desc=Curiosity%20is%20my%20starting%20point.%20Innovation%20is%20my%20direction.&descAlignY=60&descSize=15" width="100%" alt="Pastel lavender and blush welcome banner for Sasmita" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:DDD2F5,50:B9C9F5,100:E8DDF8&text=Sasmita%20Ganesh%20Moorthy&fontColor=493B70&fontSize=38&fontAlignY=38&desc=Curiosity%20is%20my%20starting%20point.%20Innovation%20is%20my%20direction.&descAlignY=58&descSize=14" width="100%" />
 
-### Biomedical Engineering · Artificial Intelligence · Creative Technology
+<br/>
 
-*Exploring ideas at the intersection of healthcare, intelligent systems, and software.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=9277C9&center=true&vCenter=true&width=650&lines=Biomedical+Engineering+Student;Artificial+Intelligence+%26+ML+Explorer;Healthcare+Technology+Enthusiast;Creative+Problem+Solver;Learning+%7C+Building+%7C+Growing" alt="Animated introduction" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-8065A8?style=flat-square&logo=github&logoColor=white)](https://github.com/sasmitaganeshmoorthy-cmyk)
+<br/>
+
+<a href="https://github.com/sasmitaganeshmoorthy-cmyk">
+  <img src="https://komarev.com/ghpvc/?username=sasmitaganeshmoorthy-cmyk&label=PROFILE%20VISITORS&color=9B82C8&style=flat" alt="Profile visitors" />
+</a>
 
 </div>
 
 ---
 
-## A little about me
+## ✦ About Me
 
-Hello! I'm **Sasmita**, a third-year Biomedical Engineering student pursuing an honours specialization in **Artificial Intelligence and Machine Learning**.
+Hello! I'm **Sasmita**, a Biomedical Engineering student exploring the intersection of healthcare, technology, and intelligent systems.
 
-I enjoy learning how technology works and exploring how it can solve meaningful problems. Biomedical engineering introduced me to the human side of innovation; programming and AI are helping me explore new ways to turn ideas into practical solutions.
+I enjoy understanding how things work, experimenting with new technologies, and turning ideas into meaningful projects.
 
-I'm still growing as a developer, and I believe every experiment, project, and challenge is an opportunity to learn something valuable.
+- 🎓 Third-year Biomedical Engineering student
+- 🧠 Honours specialization in Artificial Intelligence and Machine Learning
+- 🩺 Interested in healthcare technology and biomedical innovation
+- 💻 Exploring programming, software development, and AI/ML
+- 🌱 Currently strengthening my programming and problem-solving skills
+- ✨ Believe in learning by building, experimenting, and improving
 
-> **Curiosity is my starting point. Innovation is my direction.**
-
-## The spaces I'm exploring
-
-| Area | What draws me to it |
-| --- | --- |
-| **Biomedical innovation** | Connecting engineering concepts with healthcare needs. |
-| **Artificial intelligence & ML** | Understanding how data and intelligent systems can support real-world decisions. |
-| **Software development** | Turning ideas into useful, thoughtful digital experiences. |
-| **Creative problem-solving** | Exploring different approaches, testing ideas, and learning through building. |
-
-## My toolkit
-
-*These are tools and technologies I'm learning or using in projects. My experience level varies by technology.*
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-learning%20%26%20building-8B78B8?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-fundamentals-8B78B8?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Java-basics-8B78B8?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML-8B78B8?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-8B78B8?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-8B78B8?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Arduino-8B78B8?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-8B78B8?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
-</p>
-
-## Things I've been building
-
-### 🩺 [AKI-Guard](https://github.com/sasmitaganeshmoorthy-cmyk/AKI-Guard)
-**Biomedical monitoring · Embedded systems · Healthcare technology**
-
-An academic hardware-and-software project exploring a wearable monitoring approach for identifying physiological patterns associated with Acute Kidney Injury risk. The repository documents the proposed system, sensor parameters, Arduino-based architecture, methodology, and development status.
-
-`Arduino Uno` `Embedded C/C++` `Biomedical sensors` `Wireless communication`
-
-<sub>Project status: prototype / development stage. It is an academic project, not a clinical diagnostic system.</sub>
-
-### ⚛️ [Quantum Learning Studio – Full Stack](https://github.com/sasmitaganeshmoorthy-cmyk/Quantum-Learning-Studio-FullStack)
-**Collaborative project · Quantum computing education · Full-stack development**
-
-A team-built learning platform designed to make quantum computing concepts more approachable. The repository contains separate frontend and backend applications, with a modern web stack and AI-assisted learning integration. This project was part of our internal Smart India Hackathon selection journey.
-
-`Next.js` `React` `Tailwind CSS` `Express` `MongoDB` `Clerk` `AI integration`
-
-### 🧠 Dementia Support Website
-**Individual concept · Memory engagement · Web development**
-
-An individual website project exploring game-like activities to encourage memory engagement and make interaction more approachable for people with dementia. Chatbot and voice-conversation ideas are part of the planned direction; they should not be considered completed features.
-
-`HTML` `CSS` `JavaScript`
-
-<sub>Repository link will be added when the project is published.</sub>
-
-### 🌤️ Morning Ease / Daily Planner
-**Personal project · Productivity · Human-centred design**
-
-A personal planner concept designed to make it easier to begin the day with intention, organise study tasks, and build manageable routines. It explores a friendly reminder experience with distinct helper characters.
-
-<sub>Repository link will be added when the project is published.</sub>
+> *Curiosity is my starting point. Innovation is my direction.*
 
 ---
 
-## Learning is part of the journey
-
-I'm continuously strengthening my foundations and exploring:
-
-- Python development and problem-solving
-- Data structures and algorithms
-- Artificial intelligence, machine learning, and deep learning fundamentals
-- Software development practices and Git workflows
-- The possibilities of AI in healthcare and biomedical applications
-
-I value steady progress over pretending to know everything. The goal is to keep asking better questions and building better solutions.
-
-## A snapshot of my GitHub journey
+## ✧ My Areas of Interest
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sasmitaganeshmoorthy-cmyk&show_icons=true&hide_border=true&title_color=8065A8&icon_color=B58BCB&text_color=625A70&bg_color=00000000&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasmitaganeshmoorthy-cmyk&layout=compact&hide_border=true&title_color=8065A8&text_color=625A70&bg_color=00000000" alt="Most used languages on GitHub" />
+| 🩺 Biomedical Innovation | 🤖 Artificial Intelligence |
+|:---:|:---:|
+| Healthcare Technology | Machine Learning |
+| Medical Devices | Intelligent Systems |
+| Digital Health | Deep Learning |
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sasmitaganeshmoorthy-cmyk&bg_color=00000000&color=8065A8&line=B58BCB&point=D99ABF&area=true&area_color=EADCF8&hide_border=true" width="95%" alt="GitHub contribution activity graph" />
+| 💻 Software Development | 💡 Creative Problem Solving |
+|:---:|:---:|
+| Python Programming | Project Development |
+| Web Development | Design Thinking |
+| Data Structures | Continuous Learning |
 
 </div>
 
-<sub>These cards are generated from public GitHub activity by third-party services. They may take time to load or occasionally be unavailable; the underlying GitHub profile remains the source of truth.</sub>
+---
 
-## Find me on GitHub
-
-I'm always learning, experimenting, and looking for meaningful problems to explore. If something here interests you, feel free to explore the repositories or connect through GitHub.
+## ⚙️ Technologies & Tools
 
 <div align="center">
 
-**Thanks for stopping by. Keep learning, keep creating, and keep looking for possibilities.**
+### Programming Languages
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:DCEBFA,50:F5DCEB,100:EADCF8" width="100%" alt="Pastel gradient footer" />
+<img src="https://skillicons.dev/icons?i=python,c,java" />
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+
+### Exploring
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-9B82C8?style=for-the-badge&logo=googlecolab&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-B9A1E5?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Healthcare%20Technology-A8B9E8?style=for-the-badge&logo=heart&logoColor=white" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+A collection of ideas, experiments, and projects where I combine technology with practical problem-solving.
+
+### 🩺 AKI-Guard
+**Biomedical Engineering | Hardware + Software**
+
+An academic prototype focused on Acute Kidney Injury (AKI) analysis and preventive monitoring.
+
+- Arduino-based prototype using physiological sensors.
+- Explores patient parameter monitoring and analysis.
+- Designed to support awareness and preventive healthcare.
+
+<a href="https://github.com/sasmitaganeshmoorthy-cmyk/AKI-Guard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=AKI-Guard&theme=tokyonight&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8" alt="AKI-Guard repository card" />
+</a>
+
+### ⚛️ Quantum Learning Studio
+**Full-Stack Development | Team Project**
+
+An interactive learning platform concept designed to make quantum computing easier to explore.
+
+- Introduces qubits, superposition, entanglement, and quantum algorithms.
+- Includes interactive circuit-learning concepts and simulation features.
+- Developed as part of a team project selected in an internal Smart India Hackathon process.
+
+<a href="https://github.com/sasmitaganeshmoorthy-cmyk/Quantum-Learning-Studio-FullStack">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=Quantum-Learning-Studio-FullStack&theme=tokyonight&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8" alt="Quantum Learning Studio repository card" />
+</a>
+
+### 🧩 Dementia Support Website
+**Web Development | Individual Project**
+
+A website concept designed to support memory engagement through simple, game-like activities.
+
+- Focuses on memory-related interaction and engagement.
+- Explores multilingual accessibility.
+- Chatbot and voice-conversation features are planned/in development.
+
+### ☁️ Morning Ease – Daily Planner
+**Personal Productivity Project**
+
+A personal planner concept created to encourage more intentional mornings and organized daily routines.
+
+- Designed around simple reminders and daily planning.
+- Explores friendly assistant characters and a calming user experience.
+- Built as a personal productivity experiment.
+
+---
+
+## 🧭 My Learning Journey
+
+<div align="center">
+
+| Stage | Focus | Journey |
+|:---|:---|:---|
+| 🩺 Foundation | Biomedical Engineering | Understanding healthcare and medical technology |
+| 💻 Programming | Python, C, Java | Building programming fundamentals |
+| 🌐 Development | HTML, CSS, JavaScript | Exploring web development |
+| 🤖 AI/ML | Machine Learning concepts | Learning intelligent systems |
+| 🔬 Experimentation | Projects and prototypes | Applying concepts through building |
+| 🚀 Next Horizon | Stronger coding and real-world projects | Growing as an engineer and developer |
+
+</div>
+
+**Currently learning:** Python development, programming problem-solving, and practical applications of AI/ML.
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=sasmitaganeshmoorthy-cmyk&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sasmitaganeshmoorthy-cmyk&show_icons=true&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8&rank_icon=github" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasmitaganeshmoorthy-cmyk&layout=compact&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879" alt="Most used languages" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sasmitaganeshmoorthy-cmyk&bg_color=F7F3FC&color=8064B5&line=9B82C8&point=6E8BCB&area=true&hide_border=true" width="95%" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sasmitaganeshmoorthy-cmyk/sasmitaganeshmoorthy-cmyk/output/github-snake.svg" alt="Animated contribution snake" />
+
+</div>
+
+---
+
+## 🌱 A Little More About My Journey
+
+I am still learning, experimenting, and discovering the areas where I can make the greatest impact.
+
+I want to build technology that is not only innovative but also useful, accessible, and meaningful.
+
+**One idea. One project. One improvement at a time.**
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:E8DDF8,50:B9C9F5,100:DDD2F5&section=footer" width="100%" />
 
 </div>

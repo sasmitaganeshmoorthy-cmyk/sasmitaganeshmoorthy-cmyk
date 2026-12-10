@@ -153,31 +153,6 @@ A personal planner concept created to encourage more intentional mornings and or
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sasmitaganeshmoorthy-cmyk&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sasmitaganeshmoorthy-cmyk&show_icons=true&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasmitaganeshmoorthy-cmyk&layout=compact&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879" alt="Most used languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sasmitaganeshmoorthy-cmyk&bg_color=F7F3FC&color=8064B5&line=9B82C8&point=6E8BCB&area=true&hide_border=true" width="95%" alt="Contribution activity graph" />
-
-</div>
-
----
 
 ## 🐍 Contribution Journey
 

@@ -1,222 +1,208 @@
 
-<!-- ===================================================
-     SASMITA | PERSONAL GITHUB PORTFOLIO
-     Theme: Lavender Techfolio
-==================================================== -->
+<!-- =====================================================
+     SASMITA | NEURAL LAB
+     Biomedical Engineering x AI x Software
+====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=230&color=gradient&customColorList=12,14,20,24&text=Sasmita%20Ganesh%20Moorthy&fontSize=40&fontColor=493B70&fontAlignY=42&desc=Biomedical%20Engineering%20%7C%20Software%20%7C%20AI%2FML&descSize=15&descAlignY=63&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080D1B,35:17133A,70:25205A,100:071B30&text=SASMITA&fontColor=E8E4FF&fontSize=65&fontAlignY=42&desc=BIOMEDICAL%20ENGINEER%20%7C%20AI%2FML%20EXPLORER%20%7C%20TECH%20INNOVATOR&descSize=12&descColor=80E8F2&descAlignY=63&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=9277C9&center=true&vCenter=true&width=650&lines=Exploring+the+intersection+of+healthcare+%26+technology;Building+ideas+into+working+projects;Learning+Python+%7C+AI%2FML+%7C+Software;Curiosity+drives+me.+Innovation+defines+me." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=72E5F2&center=true&vCenter=true&width=700&lines=Exploring+the+future+of+Biomedical+Technology;Learning+%7C+Experimenting+%7C+Building;Where+Healthcare+meets+Artificial+Intelligence;Turning+curiosity+into+engineering+projects" />
 
 <br/><br/>
 
-<a href="https://github.com/sasmitaganeshmoorthy-cmyk">
-<img src="https://komarev.com/ghpvc/?username=sasmitaganeshmoorthy-cmyk&style=flat-square&color=9277C9&label=PROFILE+VIEWS" />
-</a>
-
-<a href="https://github.com/sasmitaganeshmoorthy-cmyk?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-BCABD9?style=flat-square&logo=github&logoColor=white" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=sasmitaganeshmoorthy-cmyk&style=for-the-badge&color=5B4B9A&label=PROFILE+VISITS" />
 
 <br/><br/>
 
-**Learning with curiosity. Building with purpose. Growing through innovation.**
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-10182B?style=for-the-badge&logo=github&logoColor=80E8F2)](https://github.com/sasmitaganeshmoorthy-cmyk)
 
 </div>
 
 ---
 
-## 01. A little about me
+<div align="center">
 
-<img align="right" width="185" src="https://github.com/user-attachments/assets/" />
+## `01 // SYSTEM INTRODUCTION`
 
-Hello! I'm **Sasmita**, a third-year Biomedical Engineering student pursuing an honours specialization in Artificial Intelligence and Machine Learning.
+### Hello, World! I'm Sasmita.
 
-I'm interested in building solutions at the intersection of engineering, healthcare, and intelligent technology.
+**An engineering student exploring the intersection of healthcare, software and intelligent systems.**
 
-I enjoy exploring how software can solve real-world problems, experimenting with new ideas, and transforming concepts into practical projects.
+</div>
 
-- 🎓 Biomedical Engineering Undergraduate
-- 🤖 Honours Specialization in AI & Machine Learning
-- 💻 Exploring Software Development and Programming
-- 🩺 Interested in Healthcare Technology and Medical Innovation
-- 🔬 Interested in hardware-software integration
-- 🌱 Currently strengthening Python, SQL and problem-solving
+I'm a third-year Biomedical Engineering undergraduate pursuing an honours specialization in Artificial Intelligence and Machine Learning.
 
-<br clear="right"/>
+I am interested in understanding real-world problems and developing technology-driven solutions through experimentation, engineering and software.
+
+```python
+class Sasmita:
+    def __init__(self):
+        self.education = "Biomedical Engineering"
+        self.specialization = "Artificial Intelligence & ML"
+        self.interests = [
+            "Biomedical Innovation",
+            "Software Development",
+            "Artificial Intelligence",
+            "Healthcare Technology"
+        ]
+        self.current_focus = [
+            "Python Development",
+            "SQL",
+            "Problem Solving",
+            "Engineering Projects"
+        ]
+
+    def mission(self):
+        return "Building technology with purpose."
+```
 
 ---
 
-## 02. What I'm interested in
-
 <div align="center">
+
+## `02 // ENGINEERING DOMAINS`
+
+*Three disciplines. One direction: meaningful innovation.*
+
+</div>
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td width="33%" align="center">
 
-### 🩺 Biomedical Innovation
+<img src="https://img.shields.io/badge/01-BIOMEDICAL-111A30?style=for-the-badge&labelColor=243B57" />
 
-Medical Technology
+### 🧬 Biomedical
 
-Healthcare Engineering
-
-Biomedical Devices
-
-Digital Health
-
-</td>
-<td align="center" width="50%">
-
-### 🤖 Artificial Intelligence
-
-Machine Learning
-
-Intelligent Systems
-
-AI in Healthcare
-
-Deep Learning
+- Medical Devices
+- Healthcare Technology
+- Physiological Monitoring
+- Biomedical Innovation
 
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
+<td width="33%" align="center">
 
-### 💻 Software Development
+<img src="https://img.shields.io/badge/02-ARTIFICIAL%20INTELLIGENCE-111A30?style=for-the-badge&labelColor=39316A" />
 
-Python Programming
+### 🤖 AI / ML
 
-Data Structures
-
-Problem Solving
-
-Software Applications
+- Machine Learning
+- Intelligent Systems
+- AI in Healthcare
+- Deep Learning Concepts
 
 </td>
-<td align="center" width="50%">
+<td width="33%" align="center">
 
-### 💡 Innovation
+<img src="https://img.shields.io/badge/03-SOFTWARE-111A30?style=for-the-badge&labelColor=15505B" />
 
-Research & Development
+### 💻 Software
 
-Hardware + Software
-
-Creative Problem Solving
-
-Project Building
+- Python
+- SQL
+- Programming Logic
+- Application Development
 
 </td>
 </tr>
 </table>
 
+---
+
+<div align="center">
+
+## `03 // TECHNOLOGY STACK`
+
+*Tools I use, skills I'm developing, and technologies I'm exploring.*
+
+### Programming
+
+<img src="https://skillicons.dev/icons?i=python,c,java&theme=dark" />
+
+### Database
+
+<img src="https://img.shields.io/badge/SQL-10182B?style=for-the-badge&logo=postgresql&logoColor=72E5F2" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark" />
+
+### Exploring
+
+<img src="https://img.shields.io/badge/AI-Exploring-25205A?style=flat-square&logo=openai&logoColor=80E8F2" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Learning-25205A?style=flat-square&logo=tensorflow&logoColor=80E8F2" />
+<img src="https://img.shields.io/badge/Healthcare%20Innovation-Researching-25205A?style=flat-square&logo=heart&logoColor=80E8F2" />
+
 </div>
 
 ---
 
-## 03. My Tech Stack
-
 <div align="center">
 
-**Programming Languages**
+## `04 // PROJECT LABORATORY`
 
-<img src="https://skillicons.dev/icons?i=python,c,java&theme=light" />
-
-**Database**
-
-<img src="https://img.shields.io/badge/SQL-8064B5?style=for-the-badge&logo=sqlite&logoColor=white" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=light" />
-
-**Currently Exploring**
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-E5D9F5?style=flat-square&logo=googlecolab&logoColor=7656A5" />
-<img src="https://img.shields.io/badge/Machine%20Learning-D9E0FA?style=flat-square&logo=tensorflow&logoColor=6758A1" />
-<img src="https://img.shields.io/badge/Healthcare%20Technology-F6DDEB?style=flat-square&logo=heart&logoColor=A65C91" />
+*Ideas under development. Problems worth solving. Technology in action.*
 
 </div>
 
----
+### [01] AKI-Guard
 
-## 04. Selected Projects
+<img src="https://img.shields.io/badge/BIOMEDICAL-ENGINEERING-172A48?style=flat-square" />
+<img src="https://img.shields.io/badge/HARDWARE-PLUS-SOFTWARE-25205A?style=flat-square" />
 
-A few projects where I explore engineering, technology, and practical problem-solving.
-
-<div align="center">
-
-### 🩺 AKI-Guard
 **Acute Kidney Injury Analysis & Prevention**
 
-<img src="https://img.shields.io/badge/Domain-Biomedical%20Engineering-9277C9?style=flat-square" />
-<img src="https://img.shields.io/badge/Type-Hardware%20%2B%20Software-B9A8DE?style=flat-square" />
+An academic hardware-software prototype exploring continuous physiological parameter monitoring and analysis for early awareness of potential kidney injury.
 
-</div>
+- Arduino-based monitoring prototype.
+- Physiological sensor integration.
+- Data collection and software interface.
 
-An academic prototype exploring continuous physiological-parameter monitoring and analysis to support early awareness of potential kidney injury.
-
-- Arduino-based hardware prototype.
-- Integrates physiological sensing and monitoring.
-- Combines device-level data collection with a software interface.
-
-<div align="center">
-
-<a href="https://github.com/sasmitaganeshmoorthy-cmyk/AKI-Guard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=AKI-Guard&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8" />
-</a>
-
-</div>
+[→ Explore Repository](https://github.com/sasmitaganeshmoorthy-cmyk/AKI-Guard)
 
 ---
 
-<div align="center">
+### [02] Quantum Learning Studio
 
-### ⚛️ Quantum Learning Studio
-**Interactive Quantum Computing Platform**
+<img src="https://img.shields.io/badge/QUANTUM-COMPUTING-25205A?style=flat-square" />
+<img src="https://img.shields.io/badge/TEAM-PROJECT-172A48?style=flat-square" />
 
-<img src="https://img.shields.io/badge/Domain-Quantum%20Computing-9277C9?style=flat-square" />
-<img src="https://img.shields.io/badge/Type-Team%20Project-B9A8DE?style=flat-square" />
+**Interactive Quantum Computing Learning Platform**
 
-</div>
+A collaborative project focused on making quantum computing easier to understand through interactive learning and circuit simulation.
 
-A team-developed learning platform designed to make quantum computing concepts more accessible through interactive learning and simulation.
-
-- Explores qubits, superposition and entanglement.
-- Includes quantum circuit-building and simulation concepts.
+- Qubits, superposition and entanglement.
+- Quantum circuit-building concepts.
+- Interactive simulation and learning features.
 - Selected during the internal Smart India Hackathon process.
 
-<div align="center">
-
-<a href="https://github.com/sasmitaganeshmoorthy-cmyk/Quantum-Learning-Studio-FullStack">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=Quantum-Learning-Studio-FullStack&hide_border=true&bg_color=F7F3FC&title_color=8064B5&text_color=625879&icon_color=9B82C8" />
-</a>
-
-</div>
+[→ Explore Repository](https://github.com/sasmitaganeshmoorthy-cmyk/Quantum-Learning-Studio-FullStack)
 
 ---
 
-### 🧩 Dementia Support Website
+### [03] Dementia Support Website
 
-**Individual Web Development Project**
+<img src="https://img.shields.io/badge/WEB-DEVELOPMENT-172A48?style=flat-square" />
+<img src="https://img.shields.io/badge/INDIVIDUAL-PROJECT-25205A?style=flat-square" />
 
-A website concept designed to encourage memory engagement through simple, interactive activities.
+A website concept designed to encourage memory engagement through interactive activities.
 
-- Memory-oriented games and activities.
+- Memory-oriented games.
 - Multilingual accessibility exploration.
-- Chatbot and voice-conversation features planned/in development.
+- Chatbot and voice interaction features planned / in development.
 
 ---
 
-### ☁️ Morning Ease — Daily Planner
+### [04] Morning Ease
 
-**Personal Productivity Project**
+<img src="https://img.shields.io/badge/PRODUCTIVITY-TECHNOLOGY-172A48?style=flat-square" />
+<img src="https://img.shields.io/badge/PERSONAL-PROJECT-25205A?style=flat-square" />
 
-A personal productivity concept focused on creating a calmer and more intentional daily routine.
+A personal daily-planning concept designed to encourage intentional routines and a calmer productivity experience.
 
 - Daily planning and reminders.
 - Friendly assistant-character concepts.
@@ -224,32 +210,67 @@ A personal productivity concept focused on creating a calmer and more intentiona
 
 ---
 
-## 05. My GitHub Activity
+<div align="center">
+
+## `05 // DEVELOPMENT PROTOCOL`
+
+*My current learning trajectory.*
+
+</div>
+
+| Area | Current direction |
+|---|---|
+| Python | Programming fundamentals and problem solving |
+| SQL | Database fundamentals and queries |
+| Data Structures | Strengthening core concepts |
+| AI / ML | Understanding algorithms and applications |
+| Biomedical Engineering | Hardware and physiological monitoring |
+| Software | Building practical applications |
+
+> Not just collecting technologies — understanding them, practising them, and applying them.
+
+---
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=sasmitaganeshmoorthy-cmyk&show_icons=true&hide_border=true&bg_color=F8F5FC&title_color=8064B5&text_color=625879&icon_color=9B82C8&rank_icon=github" />
+## `06 // GITHUB ANALYTICS`
+
+*Every contribution is part of the learning process.*
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=sasmitaganeshmoorthy-cmyk&show_icons=true&hide_border=true&bg_color=0D1424&title_color=80E8F2&text_color=C5CBE0&icon_color=A78BFA&rank_icon=github" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sasmitaganeshmoorthy-cmyk&hide_border=true&background=F8F5FC&ring=9277C9&fire=C58CBF&currStreakLabel=8064B5&sideLabels=625879&dates=9990AA" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sasmitaganeshmoorthy-cmyk&hide_border=true&background=0D1424&ring=80E8F2&fire=A78BFA&currStreakLabel=80E8F2&sideLabels=C5CBE0&dates=8993AE" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasmitaganeshmoorthy-cmyk&layout=compact&hide_border=true&bg_color=0D1424&title_color=80E8F2&text_color=C5CBE0" />
 
 </div>
 
 ---
 
-## 06. Beyond the Code
-
-I believe engineering is not just about writing code or developing devices. It's about understanding problems, exploring possibilities, and creating something that makes a difference.
-
-My journey is still evolving, and every project teaches me something new.
-
 <div align="center">
 
-**Curiosity is my starting point. Innovation is my direction.**
+## `07 // BEYOND THE TERMINAL`
+
+I believe innovation begins with asking better questions.
+
+I'm still learning, experimenting and discovering new possibilities across engineering and technology.
+
+My goal is to develop solutions that connect scientific understanding with practical applications.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:DDD2F5,50:B9C9F5,100:E8DDF8&section=footer" width="100%" />
+**[ CURIOSITY ] → [ EXPERIMENTATION ] → [ INNOVATION ]**
+
+<br/>
+
+*Curiosity is my starting point. Innovation is my direction.*
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:071B30,45:25205A,100:080D1B&section=footer" />
 
 </div>

@@ -58,7 +58,7 @@ I enjoy learning new technologies, understanding how systems work, experimenting
 ```python
 class Sasmita:
     def __init__(self):
-        self.name = "Sasmita Ganesh Moorthy"
+        self.name = "Sasmita Ganeshmoorthy"
         self.field = "Biomedical Engineering"
         self.specialization = "AI & Machine Learning"
         self.interests = [
@@ -249,8 +249,10 @@ An academic biomedical engineering prototype focused on physiological-parameter 
 
 <div align="center">
 
+<div align="center">
+
 <a href="https://github.com/sasmitaganeshmoorthy-cmyk/AKI-Guard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=AKI-Guard&hide_border=true&bg_color=0D1424&title_color=80E8F2&text_color=C5CBE0&icon_color=A78BFA" />
+<img src="https://img.shields.io/badge/EXPLORE_AKI--GUARD-0D1424?style=for-the-badge&logo=github&logoColor=80E8F2&labelColor=25205A" />
 </a>
 
 </div>
@@ -281,11 +283,7 @@ A collaborative project designed to make quantum computing concepts more accessi
 
 <div align="center">
 
-<a href="https://github.com/sasmitaganeshmoorthy-cmyk/Quantum-Learning-Studio-FullStack">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sasmitaganeshmoorthy-cmyk&repo=Quantum-Learning-Studio-FullStack&hide_border=true&bg_color=0D1424&title_color=80E8F2&text_color=C5CBE0&icon_color=A78BFA" />
-</a>
 
-</div>
 
 ---
 
